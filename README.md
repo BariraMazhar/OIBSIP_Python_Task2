@@ -6,8 +6,7 @@ This project is a simple voice assistant built using Python. It listens to user 
 ---
 
 ##  Features
-- Voice command recognition  
-- Text-to-speech response  
+- Voice command recognition
 - Greeting interaction  
 - Tells current time  
 - Tells current date  
